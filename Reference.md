@@ -1,0 +1,46 @@
+This page is intended to serve as a reference while no other tutorials have been made.
+It is basically a pastebin.
+
+# Getting the main manager instance
+Getting the main manager instance opens a lot of doors to the rest of the game's functionality!
+Almost everything related to the game is stored in this object instance. 
+
+Basic patch:
+
+```
+ [HarmonyPatch(typeof(Manager))]
+ internal class ManagerPatch
+ {   
+     [HarmonyPatch("Awake")]
+     [HarmonyPostfix]
+     static void ManagerUpdatePatch(Manager __instance) {
+         // Your code here, use __instance to get access to the Manager Instance
+     }
+}
+```
+
+
+# Listening to Input
+The normal Unity Input system works so it's possible to assign functionalities to keys that haven't been defined by the game itself. 
+A `Input.GetKeyDown()` in an `Update` method should be enough. 
+
+Core Keeper also has its own InputManager which handles some actions inside the game. Be sure not unintentionally block vanilla actions through your own code. 
+
+# Changing a recipe
+It is possible to change the recipe of an item by changing the `requiredObjectsToCraft` value.
+
+```
+foreach (var objectType in PugDatabase.objectsByType) {
+    if (ot.Value.objectID == ObjectID.CopperMiningPick) { // ObjectID can be anything!
+        List<CraftingObject> newList = new List<CraftingObject>(); // Create a new list of Crafting Objects
+
+        CraftingObject newCO = new CraftingObject(); Create a new Crafting Object
+        newCO.objectID = ObjectID.Wood; // Set the ObjectID to wood (can be anything)
+        newCO.amount = 1; // Set the required amount
+        newList.Add(newCO); // Add the requirement to the recipe
+
+        ot.Value.requiredObjectsToCraft = newList; // Set the new recipe
+    }
+}
+```
+
