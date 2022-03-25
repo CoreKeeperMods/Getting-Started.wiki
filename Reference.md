@@ -20,6 +20,13 @@ Basic patch:
 ```
 
 
+# Ensuring the game is in its main loop
+
+Use this boolean to see if the game is in its main loop: 
+```c#
+Manager.currentSceneHandler.isInGame;
+```
+
 # Listening to Input
 The normal Unity Input system works so it's possible to assign functionalities to keys that haven't been defined by the game itself. 
 A `Input.GetKeyDown()` in an `Update` method should be enough. 
