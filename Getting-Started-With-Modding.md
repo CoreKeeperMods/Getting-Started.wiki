@@ -12,6 +12,8 @@ Be sure to select the IL2CPP code examples when you're creating your mod!
 
 **Link:** [https://docs.bepinex.dev/master/articles/user_guide/installation/index.html](https://docs.bepinex.dev/master/articles/user_guide/installation/index.html)
 
+**Download the latest IL2CPP build here**: [https://builds.bepinex.dev/projects/bepinex_be](https://builds.bepinex.dev/projects/bepinex_be)
+
 ## Harmony
 Harmony is a library for patching, replacing and decorating existing classes and methods in the game. 
 The patching is done in runtime, which means you don't have to change the existing code!
