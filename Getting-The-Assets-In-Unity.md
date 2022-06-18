@@ -22,7 +22,7 @@ You should now have a folder with all the assets of the game.
 
 ## Step 2: Preparing the folder for Unity
 
-Go into the folder in the project root (called `CoreKeeper`) and create a new folder with the name `Packages`.
+Go into the folder in the project root (called `ExportedProject`) and create a new folder with the name `Packages`.
 
 Create a new file with the name `manifest.json` in the `Packages` folder and paste this into the file:
 
@@ -83,7 +83,7 @@ Create a new file with the name `manifest.json` in the `Packages` folder and pas
 
 Save `manifest.json` and go back into project root.
 
-Move all the files in the `Assets/Scripts` folder to somewhere safe and make sure the folder is empty.
+Move all the files in the `Assets/MonoScript` folder to somewhere safe and make sure the folder is empty.
 
 
 ## Step 3: Installing The right Unity version. 
@@ -106,7 +106,7 @@ Close Unity after it's done loading and the editor is shown.
 
 ## Step 5: Changing the meta files
 
-Place the scripts you temporarily moved into another directory back into the `Assets/Scripts` folder and start Unity again. 
+Place the scripts you temporarily moved into another directory back into the `Assets/MonoScript` folder and start Unity again. 
 
 If Unity asks to upgrade the project files because of deprecated functions click on `Yes, I made a backup`
 
